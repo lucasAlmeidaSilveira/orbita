@@ -31,8 +31,28 @@ pace would allow.
 
 ## Install
 
-Requirements: macOS 14 or later, and Apple's Command Line Tools
-(`xcode-select --install`). Xcode is not needed.
+Requires macOS 14 or later. Pick one of the two ways below.
+
+### Download the app
+
+1. Download `Orbita-<version>.zip` from the
+   [latest release](https://github.com/lucasAlmeidaSilveira/orbita/releases/latest),
+   unzip it and move `Orbita.app` to `/Applications`.
+2. Open it. macOS blocks the first launch because the app is not notarized
+   by Apple (that requires a paid developer account).
+3. Go to **System Settings → Privacy & Security**, scroll to the message about
+   Orbita and click **Open Anyway**. This is needed only once.
+
+If you prefer the terminal, this does the same as step 3:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Orbita.app
+```
+
+### Build from source
+
+Needs Apple's Command Line Tools (`xcode-select --install`). Xcode is not
+needed.
 
 ```sh
 git clone https://github.com/lucasAlmeidaSilveira/orbita.git
@@ -115,8 +135,14 @@ O Orbita mostra na barra de menus do Mac os limites de uso do Claude Code:
 sessão de 5 horas, semana e semana por modelo, com a hora em que cada um
 reinicia. A interface já vem traduzida para português.
 
-Para instalar, rode os três comandos da seção **Install** acima, clique no anel
-na barra de menus e depois em **Conectar ao Claude Code**.
+Para instalar, baixe o `.zip` da
+[última versão](https://github.com/lucasAlmeidaSilveira/orbita/releases/latest),
+mova o `Orbita.app` para Aplicativos e abra. Na primeira vez o macOS bloqueia:
+vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo
+Assim**. Outra opção é compilar com os três comandos da seção **Build from
+source**, que não passa por esse bloqueio.
+
+Depois clique no anel na barra de menus e em **Conectar ao Claude Code**.
 
 ## License
 
