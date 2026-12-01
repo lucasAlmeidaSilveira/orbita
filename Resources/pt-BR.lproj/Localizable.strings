@@ -1,0 +1,64 @@
+/* Ações */
+"action.refresh" = "Atualizar agora";
+"action.settings" = "Ajustes";
+"action.retry" = "Tentar de novo";
+"action.connect" = "Conectar ao Claude Code";
+"action.disconnect" = "Desconectar";
+"action.quit" = "Encerrar Orbita";
+"action.about" = "Orbita no GitHub";
+
+/* Limites */
+"limit.session.title" = "Sessão";
+"limit.session.detail" = "Janela de 5 horas";
+"limit.weekly.title" = "Semana";
+"limit.weekly.detail" = "Todos os modelos";
+"limit.weekly_model.detail" = "Somente %@";
+"limit.resets_in" = "Reinicia em %@";
+"limit.resets_soon" = "Reinicia em menos de um minuto";
+"limit.no_window" = "Nenhuma janela ativa";
+"limit.percent_used" = "%lld por cento usado";
+"limit.pace_help" = "O marcador mostra quanto da janela já passou. Uso à esquerda dele está dentro de um ritmo constante.";
+
+/* Rodapé */
+"footer.updated_now" = "Atualizado agora";
+"footer.updated_ago" = "Atualizado há %@";
+"footer.updating" = "Atualizando…";
+
+/* Primeira execução */
+"onboarding.title" = "Seus limites do Claude Code, de relance";
+"onboarding.body" = "O Orbita usa o login que o Claude Code já salvou neste Mac para consultar seu uso atual na Anthropic.";
+"onboarding.privacy" = "Somente leitura. Seu token é enviado para api.anthropic.com e para nenhum outro lugar.";
+
+/* Vazio e carregando */
+"empty.title" = "Nenhum limite informado";
+"empty.body" = "Esta conta não tem limites de uso para mostrar no momento.";
+"loading.label" = "Carregando uso";
+
+/* Ajustes */
+"settings.refresh_every" = "Atualizar a cada";
+"settings.menu_bar_shows" = "Mostrar na barra de menus";
+"settings.metric.session" = "Sessão";
+"settings.metric.weekly" = "Semana";
+"settings.metric.highest" = "Limite mais alto";
+"settings.show_percent" = "Mostrar porcentagem na barra de menus";
+"settings.launch_at_login" = "Abrir ao iniciar sessão";
+
+/* Barra de menus */
+"menubar.idle" = "Orbita";
+"menubar.usage" = "Orbita, %lld por cento usado";
+
+/* Erros */
+"error.not_found.title" = "Login do Claude Code não encontrado";
+"error.not_found.message" = "Rode claude no terminal e entre com a sua assinatura. Depois tente de novo.";
+"error.unreadable.title" = "Não foi possível ler o login do Claude Code";
+"error.unreadable.message" = "Desbloqueie as Chaves do Mac ou entre de novo no Claude Code. Depois tente de novo.";
+"error.expired.title" = "Sessão do Claude Code expirada";
+"error.expired.message" = "Abra o Claude Code uma vez para renovar o login. O Orbita detecta sozinho.";
+"error.unauthorized.title" = "Esta conta não pode consultar o uso";
+"error.unauthorized.message" = "Os limites de uso só existem para logins com assinatura do Claude.";
+"error.rate_limited.title" = "Muitas consultas";
+"error.rate_limited.message" = "O Orbita vai diminuir o ritmo e tentar de novo sozinho.";
+"error.network.title" = "Sem conexão com a Anthropic";
+"error.network.message" = "Verifique sua internet. O Orbita continua tentando em segundo plano.";
+"error.server.title" = "Resposta inesperada da Anthropic";
+"error.server.message" = "O serviço pode estar fora do ar ou ter mudado. O Orbita continua tentando. Se persistir, procure uma atualização.";

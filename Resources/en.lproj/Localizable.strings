@@ -1,0 +1,7 @@
+/*
+  English is the development language: its text is the defaultValue of each
+  entry in Sources/OrbitaUI/Localization/L10n.swift, so this file stays empty.
+  It exists so the app bundle declares English as a supported language.
+
+  To add a language, copy pt-BR.lproj and translate the values.
+*/
